@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Macsniff shows a short camera preview so you can confirm the webcam works during a pre-purchase inspection. The image stays on this Mac.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Macsniff shows a short microphone level meter so you can confirm the mic works during a pre-purchase inspection. Audio is not recorded or uploaded.</string>
+</dict>
+</plist>

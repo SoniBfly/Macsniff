@@ -1,0 +1,11 @@
+{
+  "SPHardwareDataType": [{
+    "chip_type": "Apple M9",
+    "machine_model": "Mac99,1",
+    "machine_name": "MacBook Pro",
+    "number_processors": "proc 20:0:16:4",
+    "physical_memory": "128 GB"
+  }],
+  "SPDisplaysDataType": [{"sppci_cores": "64"}],
+  "SPStorageDataType": []
+}

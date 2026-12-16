@@ -1,0 +1,23 @@
+{
+  "SPHardwareDataType": [{
+    "chip_type": "Apple M1",
+    "machine_model": "MacBookAir10,1",
+    "machine_name": "MacBook Air",
+    "model_number": "MGN63LL/A",
+    "number_processors": "proc 8:4:4",
+    "physical_memory": "8 GB",
+    "serial_number": "TESTM1AIR01"
+  }],
+  "SPDisplaysDataType": [{
+    "sppci_model": "Apple M1",
+    "sppci_cores": "7"
+  }],
+  "SPStorageDataType": [{
+    "mount_point": "/",
+    "size_in_bytes": 250000000000,
+    "physical_drive": {
+      "device_name": "APPLE SSD AP0256Q",
+      "smart_status": "Verified"
+    }
+  }]
+}
